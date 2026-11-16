@@ -1,3 +1,7 @@
+# sylph v1.1.0: Fixed bug with `--estimate-read-counts`
+
+- `--estimate-read-counts` was incorrectly underestimating the # of reads due to a mathematical error. This is now fixed. 
+
 # sylph v1.0.0: Major performance improvements with new optional database formats - 09-10-2026
 
 - Added a new database format (courtesy of Ben Woodcroft's [weebill](https://github.com/wwood/weebill) fork): `.syl2db`. This uses a two-stage profiling approach: first stage with really sparse k-mers, and second stage with dense k-mers (default `-c 200` as before). This improves speed and memory usage by several times for *prokaryotic genomes* at little to no sensitive cost. 

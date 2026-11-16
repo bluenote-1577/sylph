@@ -540,7 +540,9 @@ pub fn contain(mut args: ContainArgs, pseudotax_in: bool) {
                     }
                     for thing in stats_vec_seq.iter_mut(){
                         if args.estimate_read_counts{
-                            thing.seq_abund = Some((thing.final_est_cov * thing.genome_sketch.gn_size as f64 / sequence_sketch.mean_read_length * bases_explained).round());
+                            //let normalized_length = sequence_sketch.mean_read_length - sequence_sketch.k as f64 + 1.;
+                            let normalized_length = sequence_sketch.mean_read_length;
+                            thing.seq_abund = Some((thing.final_est_cov * thing.genome_sketch.gn_size as f64 / normalized_length).round());
                         }
                         else{
                             let seq_abund = thing.final_est_cov * thing.genome_sketch.gn_size as f64 / total_seq_cov * 100. * bases_explained;
