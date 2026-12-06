@@ -1,6 +1,8 @@
-# sylph v1.1.0: Fixed bug with `--estimate-read-counts`
+# sylph v1.1.0: Fixed bug with `--estimate-read-counts`, faster `profile`
 
 - `--estimate-read-counts` was incorrectly underestimating the # of reads due to a mathematical error. This is now fixed. 
+- `profile` is faster: ~2x for normal builds and ~19x for the static musl binary on the GitHub releases page. Was due to an inefficiency in k-mer reassignment (thanks to @zhfanrui, [#95](https://github.com/bluenote-1577/sylph/pull/95)).
+- Fixed: if the same genome was loaded twice (e.g. the same `.syldb` given twice), `profile` reported it twice at half abundance each. It is now reported once.
 
 # sylph v1.0.0: Major performance improvements with new optional database formats - 09-10-2026
 
