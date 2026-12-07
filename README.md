@@ -7,6 +7,8 @@
 
 **Sylph** is a tool for ultrafast taxonomic profiling of metagenomic shotgun reads. Sylph can detect species and their abundances against massive databases such as GTDB (~200k genomes) in seconds. 
 
+**New to sylph?** Check out this [1-page infographic summarizing usage](https://sylph-docs.github.io/assets/sylph_workflow.html).
+
 ### Why sylph?
 
 1. **Ultrafast, multithreaded, multi-sample**: sylph can be > 50x faster than other methods. Sylph only takes ~5 GB of RAM for profiling against the entire GTDB-R232 database (200k genomes).
@@ -15,7 +17,7 @@
 
 3. **Accurate (containment) ANI information**: sylph can give accurate **ANI estimates** between reference genomes and your metagenome sample down to 0.1x coverage.
 
-4. **Customizable databases and pre-built databases**: We offer pre-built databases of [prokaryotes, viruses, eukaryotes](pre‐built-databases.md). Custom databases (e.g. using your own MAGs) are easy to build.  
+4. **Customizable databases and pre-built databases**: We offer pre-built databases of [prokaryotes, viruses, eukaryotes](https://sylph-docs.github.io/pre%E2%80%90built-databases/). Custom databases (e.g. using your own MAGs) are easy to build.  
 
 5. **Short or long reads**: Sylph works for nanopore, PacBio, and short reads. Sylph is the most accurate method [on Oxford Nanopore's independent benchmarks](https://nanoporetech.com/resource-centre/genomic-and-epigenomic-insights-into-microbial-biology-with-nanopore-metagenomic-and-isolate-sequencing).
 
